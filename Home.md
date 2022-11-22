@@ -9,4 +9,5 @@ Welcome to the discus-whole-class-team wiki!
 
 # Development
  
- - [Package Structure](https://github.com/AgileAppstate/discus-whole-class-team/pull/43)
+- [Package Structure](https://github.com/AgileAppstate/discus-whole-class-team/pull/43)
+- [Database Structure](https://github.com/AgileAppstate/discus-whole-class-team/blob/main/util/db.py)
