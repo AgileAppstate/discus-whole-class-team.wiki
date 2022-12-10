@@ -13,5 +13,7 @@ nvm for windows:
 
 # Setup
 from directory: ```/client``` run command: ```npm i```
+
 running web server - ```npm run dev```
+
 running api & db server - ```python run.py api```  
